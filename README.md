@@ -22,6 +22,8 @@ npm run dev
 
 The dev server listens on **http://localhost:12000** (port 12001 is used by the production preview).
 
+On Windows, double-click **`run.bat`** to start Vite on **http://localhost:2345**. The script checks for Node.js, installs dependencies when needed, and keeps the terminal open if startup fails.
+
 ```bash
 npm run build
 npm run preview
