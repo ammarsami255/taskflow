@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-ssr/
+.vite/
+.agent_tmp/
+*.local
+*.log
+.DS_Store
+tsconfig.tsbuildinfo
